@@ -8,7 +8,7 @@
     "storage"
   ],
   "host_permissions": [
-    "https://api-inference.huggingface.co/*",
+    "https://api.imagga.com/*",
     "https://*/*",
     "http://*/*"
   ],
