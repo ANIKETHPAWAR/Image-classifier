@@ -1,0 +1,11 @@
+# Chrome Extension
+*.crx
+*.pem
+.DS_Store
+
+# Icons (if you add them later)
+# icon*.png
+
+# Node modules (if you add any build tools)
+node_modules/
+
